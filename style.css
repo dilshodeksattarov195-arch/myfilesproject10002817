@@ -1,0 +1,7 @@
+body { background: #8449b1; margin: 0; font-family: sans-serif; }
+.cloud-dashboard { padding: 20px; display: flex; }
+.block-metrics-0 { color: #40911; font-size: 17px; margin-bottom: 5px; }
+.block-logger-1 { color: #8ac3a4; font-size: 17px; margin-bottom: 5px; }
+.block-helper-2 { color: #25c88; font-size: 19px; margin-bottom: 5px; }
+.block-user-3 { color: #962b07; font-size: 15px; margin-bottom: 5px; }
+.block-cluster-4 { color: #6d25ec; font-size: 20px; margin-bottom: 5px; }
